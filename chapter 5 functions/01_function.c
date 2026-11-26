@@ -32,7 +32,7 @@ int main(){
 
     // int c2 = a2 + b2;
     // printf("The sum is %d\n", c2);
-   int c2 = sum(a2, b2); //Function call
+   int c2 = sum(a2, b2);   //Function call
    printf("%d\n", c2);
 
     return 0;
